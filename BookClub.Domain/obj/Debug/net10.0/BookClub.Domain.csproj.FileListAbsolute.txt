@@ -1,0 +1,11 @@
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/bin/Debug/net10.0/BookClub.Domain.deps.json
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/bin/Debug/net10.0/BookClub.Domain.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/bin/Debug/net10.0/BookClub.Domain.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.AssemblyInfoInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.AssemblyInfo.cs
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.csproj.CoreCompileInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/refint/BookClub.Domain.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/BookClub.Domain.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Domain/obj/Debug/net10.0/ref/BookClub.Domain.dll

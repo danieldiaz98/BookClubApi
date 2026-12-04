@@ -1,0 +1,15 @@
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/bin/Debug/net10.0/BookClub.Application.deps.json
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/bin/Debug/net10.0/BookClub.Application.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/bin/Debug/net10.0/BookClub.Application.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/bin/Debug/net10.0/BookClub.Domain.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/bin/Debug/net10.0/BookClub.Domain.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.csproj.AssemblyReference.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.AssemblyInfoInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.AssemblyInfo.cs
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.csproj.CoreCompileInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.8E60DFAE.Up2Date
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/refint/BookClub.Application.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/BookClub.Application.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Application/obj/Debug/net10.0/ref/BookClub.Application.dll

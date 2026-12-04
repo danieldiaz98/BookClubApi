@@ -1,0 +1,17 @@
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Infrastructure.deps.json
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Infrastructure.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Infrastructure.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Application.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Domain.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Application.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/bin/Debug/net10.0/BookClub.Domain.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.csproj.AssemblyReference.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.AssemblyInfoInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.AssemblyInfo.cs
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.csproj.CoreCompileInputs.cache
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.7ECC546C.Up2Date
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/refint/BookClub.Infrastructure.dll
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/BookClub.Infrastructure.pdb
+/home/danieldiaz/Documentos/work/BookClubApi/BookClub.Infrastructure/obj/Debug/net10.0/ref/BookClub.Infrastructure.dll

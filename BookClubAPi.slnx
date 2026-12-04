@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BookClub.Api/BookClub.Api.csproj" />
+  <Project Path="BookClub.Application/BookClub.Application.csproj" />
+  <Project Path="BookClub.Domain/BookClub.Domain.csproj" />
+  <Project Path="BookClub.Infrastructure/BookClub.Infrastructure.csproj" />
+</Solution>
